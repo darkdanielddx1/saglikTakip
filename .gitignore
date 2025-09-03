@@ -1,0 +1,34 @@
+cat > .gitignore <<EOL
+# Xcode
+DerivedData/
+build/
+*.xcuserdata
+*.xcuserstate
+*.xcscmblueprint
+*.xccheckout
+
+# SwiftPM
+/.build/
+Packages/
+Package.resolved
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/Build/
+
+# Fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots
+fastlane/test_output
+
+# Diğer
+*.moved-aside
+*.xcworkspace/xcuserdata/
+*.ipa
+*.dSYM.zip
+*.dSYM
+EOL
+

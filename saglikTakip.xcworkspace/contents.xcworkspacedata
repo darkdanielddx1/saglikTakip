@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<Workspace
+   version = "1.0">
+   <Group
+      location = "group:saglikTakip"
+      name = "saglikTakip">
+      <FileRef
+         location = "group:saglikTakipApp.swift">
+      </FileRef>
+      <FileRef
+         location = "group:Assets.xcassets">
+      </FileRef>
+      <FileRef
+         location = "group:HealthStore.swift">
+      </FileRef>
+      <FileRef
+         location = "group:HealthView.swift">
+      </FileRef>
+      <FileRef
+         location = "group:saglikTakip.entitlements">
+      </FileRef>
+      <FileRef
+         location = "group:AuthViewModel.swift">
+      </FileRef>
+      <FileRef
+         location = "group:EKGSplashView.swift">
+      </FileRef>
+      <FileRef
+         location = "group:FirestoreManager.swift">
+      </FileRef>
+   </Group>
+   <FileRef
+      location = "group:GoogleService-Info.plist">
+   </FileRef>
+   <FileRef
+      location = "group:HealthData.swift">
+   </FileRef>
+   <FileRef
+      location = "group:Info.plist">
+   </FileRef>
+   <FileRef
+      location = "group:Podfile">
+   </FileRef>
+   <FileRef
+      location = "group:saglikTakip.xcworkspace">
+   </FileRef>
+   <Group
+      location = "group:saglikTakipTests"
+      name = "saglikTakipTests">
+      <FileRef
+         location = "group:saglikTakipTests.swift">
+      </FileRef>
+   </Group>
+   <Group
+      location = "group:saglikTakipUITests"
+      name = "saglikTakipUITests">
+      <FileRef
+         location = "group:saglikTakipUITests.swift">
+      </FileRef>
+      <FileRef
+         location = "group:saglikTakipUITestsLaunchTests.swift">
+      </FileRef>
+   </Group>
+</Workspace>
